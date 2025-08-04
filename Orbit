@@ -1,0 +1,4 @@
+git clone https://github.com/YOURUSERNAME/orbitwallet.git
+cd orbitwallet
+npm install
+npm run dev
